@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secret Message</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, sans-serif;
+
+    /* light yellow beach vibe */
+    background:linear-gradient(135deg,#fff6b8,#ffe9a8);
+    padding:20px;
+}
+
+/* floating beach “bubbles” */
+body::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:
+        radial-gradient(circle at 20% 30%, rgba(255,255,255,0.4) 0 10px, transparent 11px),
+        radial-gradient(circle at 70% 60%, rgba(255,255,255,0.3) 0 12px, transparent 13px),
+        radial-gradient(circle at 40% 80%, rgba(255,255,255,0.25) 0 8px, transparent 9px);
+    opacity:0.6;
+    pointer-events:none;
+}
+
+.card{
+    width:550px;
+    max-width:95%;
+    background:rgba(255,255,255,0.85);
+    border-radius:22px;
+    padding:45px 35px;
+    position:relative;
+    box-shadow:0 15px 35px rgba(0,0,0,0.12);
+    border:2px solid rgba(255, 214, 102, 0.5);
+    backdrop-filter:blur(6px);
+}
+
+.top{
+    position:absolute;
+    top:18px;
+    right:20px;
+    font-size:28px;
+}
+
+.title{
+    text-align:center;
+    font-size:1.6rem;
+    font-weight:bold;
+    color:#b87400;
+    margin-bottom:20px;
+}
+
+.line{
+    border-top:1px dashed #e6b800;
+    margin:25px 0;
+}
+
+.text{
+    text-align:center;
+    font-size:1.2rem;
+    line-height:1.8;
+    color:#6b4b00;
+    white-space:pre-line;
+}
+
+.hint{
+    margin-top:25px;
+    font-size:1rem;
+    text-align:center;
+    color:#a66a00;
+    font-style:italic;
+}
+
+.footer{
+    margin-top:30px;
+    text-align:right;
+    font-size:1.1rem;
+    color:#cc8800;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="top">🏖️</div>
+
+    <div class="title">✨ Secret Message Unlocked ✨</div>
+
+    <div class="line"></div>
+
+    <div class="text">
+Congratulations!
+
+You have unlocked a secret admirer.
+
+Reward:
+An iced drink 🥤
+
+This drink has a sender.
+
+The sender has a crush.
+
+The crush is reading this right now.🤭
+    </div>
+
+    <div class="hint">
+Hint: I was somewhere around the football field today.
+    </div>
+
+    <div class="footer">
+        — unknown sender
+    </div>
+
+</div>
+
+</body>
+</html>
